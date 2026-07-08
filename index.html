@@ -1,11 +1,530 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TANA' ARTI — Tenun Ikat Dayak</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+
+    <!-- CSS EKSTERNAL (Pisah) -->
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    
+
+    <!-- ============================================================= -->
+    <!-- SECTION 1: HERO -->
+    <!-- ============================================================= -->
+    <section id="hero">
+        <!-- Video Background - Ganti src dengan link video asli kalian -->
+        <video class="hero-video-bg" autoplay muted loop playsinline id="heroVideo">
+            <source src="https://www.pexels.com/download/video/11716400/" type="video/mp4" />
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-video-overlay"></div>
+
+        <div class="hero-content">
+            <div class="brand-badge">✦ TANA' ARTI — Warisan Leluhur</div>
+            <h1 class="hero-title">
+                Dijahit oleh Doa, <br />
+                <span class="highlight">Dikenakan oleh Ksatria.</span>
+            </h1>
+            <p class="hero-sub">
+                Mengabadikan keberanian leluhur dalam balutan estetika modern. <br />
+                Dari tangan para penenun perempuan yang menjaga kedaulatan budaya.
+            </p>
+            <div class="cta-group">
+                <button class="btn-primary" id="btnPrimary">Tenunkan Kisahmu</button>
+                <button class="btn-secondary" id="btnExplore">Jelajahi Filosofi Motif →</button>
+            </div>
+        </div>
+
+        <div class="scroll-indicator" id="scrollIndicator">
+            <span>Gulir</span>
+            <div class="line"></div>
+        </div>
+
+        <button class="sound-toggle" id="soundToggle" aria-label="Toggle Suasana">
+            <span id="soundIcon">🔇</span>
+        </button>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- SECTION 2: NARRATIVE -->
+    <!-- ============================================================= -->
+    <section id="narrative">
+        <div class="narrative-grid">
+            <div class="narrative-text" id="narrativeText">
+                <span class="section-badge">Narasi Perisai</span>
+                <h2>
+                    Perempuan di Balik <br />
+                    <em>Perlindungan Ksatria</em>
+                </h2>
+                <p>
+                    Sebelum tombak terangkat dan langkah perang dimulai, para penenun perempuan duduk dalam hening di
+                    balik alat tenun. Setiap helai benang yang mereka rangkai bukanlah sekadar benang, melainkan untaian
+                    doa yang membentuk perisai spiritual bagi para ksatria Dayak.
+                </p>
+                <p>
+                    Motif-motif yang lahir dari ujung jari mereka adalah bahasa keberanian—warisan tak kasat mata yang
+                    menjaga identitas dan roh leluhur. Merekalah pahlawan tanpa tanda jasa, yang memenangkan pertempuran
+                    budaya melalui ketenangan dan ketelitian tangan-tangan mereka.
+                </p>
+                <div class="pull-quote">
+                    <blockquote>
+                        Aku tidak menenun kain, aku menenun keberanian untuk anak cucuku.
+                    </blockquote>
+                    <div class="quote-author">— Penenun Suku Dayak Ngaju, Kalimantan Tengah</div>
+                </div>
+            </div>
+            <div class="narrative-image" id="narrativeImage">
+                <div class="image-wrapper">
+                    <img src="assets/section2.png"
+                    alt="Tangan penenun merangkai benang tenun ikat Dayak" />
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- SECTION 3: PHILOSOPHY -->
+    <!-- ============================================================= -->
+    <section id="philosophy">
+        <div class="philosophy-header" id="philosophyHeader">
+            <span class="section-badge">Bahasa Leluhur</span>
+            <h2>
+                Baca <em>Jiwa</em> di Balik <br> Setiap Helai Benang
+            </h2>
+            <p>
+                Sentuh atau klik salah satu motif di bawah ini untuk membuka kitab filosofi kuno.
+            </p>
+        </div>
+       <div class="motif-grid" id="motifGrid">
+            <div class="motif-card" data-motif="1">
+                <div class="motif-image">
+                    <img src="assets/naga.png" alt="Motif Naga Jaga" style="width: 100%; height: auto; border-radius: 8px 8px 0 0;" />
+                </div>
+                <div class="card-content">
+                    <span class="motif-icon">🐉</span>
+                    <div class="motif-name">Naga Jaga</div>
+                    <span class="motif-color-tag">Emas Tua · Pelindung</span>
+                    <p class="motif-short-desc">Penguasa alam gaib penjaga keseimbangan.</p>
+                </div>
+            </div>
+
+            <div class="motif-card" data-motif="2">
+                <div class="motif-image">
+                    <img src="assets/burung.png" alt="Motif Burung Tingang" style="width: 100%; height: auto; border-radius: 8px 8px 0 0;" />
+                </div>
+                <div class="card-content">
+                    <span class="motif-icon">🦅</span>
+                    <div class="motif-name">Burung Tingang</div>
+                    <span class="motif-color-tag">Merah Tanah · Keberanian</span>
+                    <p class="motif-short-desc">Pembawa pesan leluhur bagi jiwa yang agung.</p>
+                </div>
+            </div>
+
+            <div class="motif-card" data-motif="3">
+                <div class="motif-image">
+                    <img src="assets/tali.png" alt="Motif Tali Nyawa" style="width: 100%; height: auto; border-radius: 8px 8px 0 0;" />
+                </div>
+                <div class="card-content">
+                    <span class="motif-icon">♾️</span>
+                    <div class="motif-name">Tali Nyawa</div>
+                    <span class="motif-color-tag">Hitam-Putih · Ikatan Abadi</span>
+                    <p class="motif-short-desc">Siklus kehidupan, kelahiran, dan kemenangan.</p>
+                </div>
+            </div>
+        </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- SECTION 4: DIGITAL SHOWROOM -->
+    <!-- ============================================================= -->
+    <section id="showroom">
+        <div class="showroom-header" id="showroomHeader">
+            <span class="section-badge">Koleksi Eksklusif</span>
+            <h2>
+                Pusaka Modern, <br />
+                <em>Dijahit untuk Hari Ini</em>
+            </h2>
+            <p>
+                Arahkan kursor ke produk untuk merasakan tekstur benang melalui kaca pembesar digital kami.
+                Setiap helai adalah karya tangan penenun perempuan Kalimantan.
+            </p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Produk 1 -->
+            <div class="product-card" data-texture="https://images.unsplash.com/photo-1583494936714-1a029150d45d?w=600&auto=format&fit=crop&q=80">
+                <div class="product-image" id="prod1">
+                    <img src="assets/section4A.png" alt="Blazer Tenun Ikat Dayak Modern" />
+                    <div class="texture-lens" id="lens1"></div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Fashion · Premium</span>
+                    <div class="product-name">The Warrior's Blazer</div>
+                    <div class="product-desc">Blazer modern dengan motif Naga Jaga.</div>
+                    <span class="product-badge">Limited Edition</span>
+                </div>
+            </div>
+            <!-- Produk 2 -->
+            <div class="product-card" data-texture="https://images.unsplash.com/photo-1620799139801-8df7eb53f5b3?w=600&auto=format&fit=crop&q=80">
+                <div class="product-image" id="prod2">
+                    <img src="assets/section4B.png" alt="Tote Bag Tenun Ikat Dayak" />
+                    <div class="texture-lens" id="lens2"></div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Aksesori · Heritage</span>
+                    <div class="product-name">The Heritage Tote</div>
+                    <div class="product-desc">Tote bag kulit dengan motif Burung Tingang.</div>
+                    <span class="product-badge">Limited Edition</span>
+                </div>
+            </div>
+            <!-- Produk 3 -->
+            <div class="product-card" data-texture="https://images.unsplash.com/photo-1604416365815-db0f18512642?w=600&auto=format&fit=crop&q=80">
+                <div class="product-image" id="prod3">
+                    <img src="assets/Section4C.png" alt="Wall Tapestry Tenun Ikat Dayak" />
+                    <div class="texture-lens" id="lens3"></div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Dekorasi · Seni</span>
+                    <div class="product-name">The Ancestral Tapestry</div>
+                    <div class="product-desc">Wall hanging dengan motif Tali Nyawa.</div>
+                    <span class="product-badge">Limited Edition</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- SECTION 5: IMPACT -->
+    <!-- ============================================================= -->
+    <section id="impact">
+        <div class="impact-header" id="impactHeader">
+            <span class="section-badge">Dampak Berkelanjutan</span>
+            <h2>
+                Dampak Nyata, <br />
+                <em>Warisan Abadi</em>
+            </h2>
+            <p>
+                Setiap helai benang yang dibeli adalah napas kehidupan bagi komunitas penenun dan pelestarian budaya Kalimantan.
+                Inilah bukti nyata bahwa mode mewah dan keberlanjutan dapat berjalan beriringan.
+            </p>
+        </div>
+
+        <div class="stats-grid" id="statsGrid">
+            <div class="stat-item">
+                <span class="stat-number">150+</span>
+                <span class="stat-label">Penenun Perempuan Diberdayakan</span>
+                <span class="stat-sub">SDG 5 · Kesetaraan Gender</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">12</span>
+                <span class="stat-label">Motif Punah Dihidupkan Kembali</span>
+                <span class="stat-sub">SDG 11 · Warisan Budaya</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">5</span>
+                <span class="stat-label">Desa Tenun Didukung</span>
+                <span class="stat-sub">SDG 8 · Ekonomi Berkelanjutan</span>
+            </div>
+        </div>
+
+        <div class="testimonial-container" id="testimonialContainer">
+            <div class="testimonial-card">
+                <blockquote>
+                    “Saya menenun bukan untuk diri saya sendiri, tetapi untuk menjaga agar anak cucu saya mengenal siapa mereka.
+                    TANA' ARTI memberi kami penghargaan yang layak—bukan hanya untuk kain kami, tetapi untuk jiwa yang kami tanamkan di dalamnya.”
+                </blockquote>
+                <div class="testimonial-author">
+                    <span class="author-name">Maria U. L.</span>
+                    <span class="author-role">Penenun Suku Dayak Ngaju, Kalimantan Tengah</span>
+                    <div class="author-divider"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- SECTION 6: FINAL CTA & FOOTER -->
+    <!-- ============================================================= -->
+    <section id="final-cta">
+        <div class="final-cta-content" id="finalCtaContent">
+            <span class="section-badge">Bergabunglah</span>
+            <h2>
+                Jadilah Bagian dari <br />
+                <em>Warisan Abadi</em>
+            </h2>
+            <p>
+                Setiap helai yang kau pilih adalah doa yang terus ditenun—untuk perempuan, untuk budaya, dan untuk bumi.
+                Mari kita jaga agar benang ini tak pernah putus.
+            </p>
+            <button class="btn-primary" id="btnFinalCta">Tenunkan Kisahmu Sekarang</button>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="TikTok">TikTok</a>
+                <a href="#" aria-label="YouTube">YouTube</a>
+                <a href="#" aria-label="Email">Email</a>
+            </div>
+            <div class="footer-links">
+                <a href="#">Tentang Kami</a>
+                <a href="#">Koleksi</a>
+                <a href="#">Dampak</a>
+                <a href="#">Kontak</a>
+            </div>
+            <div class="footer-copy">
+                <span>© 2026 TANA' ARTI</span>
+                <span class="divider">·</span>
+                <span>Menjaga Warisan, Menenun Masa Depan</span>
+                <span class="divider">·</span>
+                <span class="sdg-badge">✧ Mendukung SDGs 5, 8, 11, 12</span>
+            </div>
+        </footer>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- OVERLAY / MODAL DETAIL MOTIF -->
+    <!-- ============================================================= -->
+    <div class="motif-overlay" id="motifOverlay">
+        <div class="overlay-card" id="overlayCard">
+            <button class="close-btn" id="closeOverlay">✕</button>
+            <span class="detail-icon" id="detailIcon">🐉</span>
+            <h3 class="detail-name" id="detailName">Naga Jaga</h3>
+            <span class="detail-color" id="detailColor">Emas Tua · Pelindung</span>
+            <p class="detail-philosophy" id="detailPhilosophy">Filosofi akan dimuat di sini.</p>
+            <div class="detail-symbolism" id="detailSymbolism">Simbolisme akan dimuat di sini.</div>
+        </div>
+    </div>
+
+    <!-- ============================================================= -->
+    <!-- AUDIO -->
+    <!-- ============================================================= -->
+    <audio id="ambientAudio" loop preload="none">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- ============================================================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ============================================================= -->
+    <script>
+        (function() {
+            'use strict';
+
+            // -------------------------------------------------------------
+            // 1. SOUND TOGGLE
+            // -------------------------------------------------------------
+            const audio = document.getElementById('ambientAudio');
+            const toggleBtn = document.getElementById('soundToggle');
+            const soundIcon = document.getElementById('soundIcon');
+            let isPlaying = false;
+
+            toggleBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                if (isPlaying) {
+                    audio.pause();
+                    soundIcon.textContent = '🔇';
+                    isPlaying = false;
+                } else {
+                    audio.play().catch(() => {});
+                    soundIcon.textContent = '🔊';
+                    isPlaying = true;
+                }
+            });
+
+            // -------------------------------------------------------------
+            // 2. INTERSECTION OBSERVER
+            // -------------------------------------------------------------
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.2,
+                rootMargin: '0px 0px -50px 0px'
+            });
+
+            const elementsToObserve = [
+                'narrativeText', 'narrativeImage',
+                'philosophyHeader', 'motifGrid',
+                'showroomHeader', 'productGrid',
+                'impactHeader', 'statsGrid', 'testimonialContainer',
+                'finalCtaContent'
+            ];
+
+            elementsToObserve.forEach(id => {
+                const el = document.getElementById(id);
+                if (el) observer.observe(el);
+            });
+
+            // -------------------------------------------------------------
+            // 3. NAVIGASI
+            // -------------------------------------------------------------
+            document.getElementById('scrollIndicator').addEventListener('click', function() {
+                document.getElementById('narrative').scrollIntoView({ behavior: 'smooth' });
+            });
+            document.getElementById('btnExplore').addEventListener('click', function() {
+                document.getElementById('philosophy').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            document.getElementById('btnPrimary').addEventListener('click', function(e) {
+                e.preventDefault();
+                this.textContent = '✨ Memulai Tenunan...';
+                this.style.opacity = '0.8';
+                setTimeout(() => {
+                    this.textContent = 'Tenunkan Kisahmu';
+                    this.style.opacity = '1';
+                    alert(
+                        '🔥 TANA\' ARTI: "Setiap helai benang menyimpan doa. Terima kasih telah menjaga warisan leluhur."'
+                        );
+                }, 1200);
+            });
+
+            document.getElementById('btnFinalCta').addEventListener('click', function(e) {
+                e.preventDefault();
+                this.textContent = '✨ Menenun Masa Depan...';
+                this.style.opacity = '0.8';
+                setTimeout(() => {
+                    this.textContent = 'Tenunkan Kisahmu Sekarang';
+                    this.style.opacity = '1';
+                    alert(
+                        '🌿 TANA\' ARTI: "Dengan setiap helai yang kau pilih, kau menjadi bagian dari gerakan abadi. Terima kasih."'
+                        );
+                }, 1200);
+            });
+
+            // -------------------------------------------------------------
+            // 4. PHILOSOPHY: PATTERN DECODER
+            // -------------------------------------------------------------
+            const motifData = {
+                1: {
+                    icon: '🐉',
+                    name: 'Naga Jaga',
+                    color: 'Emas Tua · Pelindung',
+                    philosophy: 'Naga dalam kepercayaan Dayak bukanlah monster, melainkan penguasa alam gaib yang bijaksana. Motif ini melambangkan perlindungan tertinggi dan keseimbangan antara dunia manusia dan roh. Hanya para pemimpin perang dan tetua adat yang dipercaya mengenakan motif ini sebagai perisai rohani.',
+                    symbolism: 'Simbolisme: Keabadian, kebijaksanaan leluhur, dan kekuatan spiritual yang melindungi dari marabahaya.'
+                },
+                2: {
+                    icon: '🦅',
+                    name: 'Burung Tingang',
+                    color: 'Merah Tanah · Keberanian',
+                    philosophy: 'Burung Enggang (Tingang) adalah pembawa pesan dari langit. Motif ini dikenakan oleh para ksatria yang telah membuktikan keberaniannya di medan perang. Warna merah tanah melambangkan darah kehidupan dan pengorbanan, sementara sayap burung melambangkan jiwa yang merdeka dan agung.',
+                    symbolism: 'Simbolisme: Keberanian tanpa batas, koneksi dengan leluhur, dan kemurnian jiwa seorang pejuang.'
+                },
+                3: {
+                    icon: '♾️',
+                    name: 'Tali Nyawa',
+                    color: 'Hitam-Putih · Ikatan Abadi',
+                    philosophy: 'Tali Nyawa adalah representasi dari ikatan tak terputus antara dunia manusia dan dunia roh. Motif ini sering digunakan dalam upacara adat kelahiran dan kematian. Garis hitam dan putih yang beriringan melambangkan siklus kehidupan—kelahiran, perjuangan, kematian, dan kelahiran kembali.',
+                    symbolism: 'Simbolisme: Siklus kehidupan abadi, keseimbangan dualitas (baik-buruk, hidup-mati), dan ikatan kekeluargaan yang tak terpisahkan.'
+                }
+            };
+
+            const overlay = document.getElementById('motifOverlay');
+            const closeBtn = document.getElementById('closeOverlay');
+            const detailIcon = document.getElementById('detailIcon');
+            const detailName = document.getElementById('detailName');
+            const detailColor = document.getElementById('detailColor');
+            const detailPhilosophy = document.getElementById('detailPhilosophy');
+            const detailSymbolism = document.getElementById('detailSymbolism');
+
+            function openMotifDetail(motifId) {
+                const data = motifData[motifId];
+                if (!data) return;
+                detailIcon.textContent = data.icon;
+                detailName.textContent = data.name;
+                detailColor.textContent = data.color;
+                detailPhilosophy.textContent = data.philosophy;
+                detailSymbolism.textContent = data.symbolism;
+                overlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeOverlayFn() {
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+                document.querySelectorAll('.motif-card').forEach(c => c.classList.remove('active'));
+            }
+
+            document.querySelectorAll('.motif-card').forEach(card => {
+                card.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const motifId = this.getAttribute('data-motif');
+                    document.querySelectorAll('.motif-card').forEach(c => c.classList.remove('active'));
+                    this.classList.add('active');
+                    openMotifDetail(motifId);
+                });
+            });
+
+            closeBtn.addEventListener('click', closeOverlayFn);
+            overlay.addEventListener('click', function(e) {
+                if (e.target === this) closeOverlayFn();
+            });
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') closeOverlayFn();
+            });
+
+            // -------------------------------------------------------------
+            // 5. SHOWROOM: MICRO-TEXTURE ZOOM LENS
+            // -------------------------------------------------------------
+            const productCards = document.querySelectorAll('.product-card');
+
+            productCards.forEach((card) => {
+                const imageContainer = card.querySelector('.product-image');
+                const lens = card.querySelector('.texture-lens');
+                const textureUrl = card.getAttribute('data-texture');
+
+                if (lens && textureUrl) {
+                    lens.style.backgroundImage = `url('${textureUrl}')`;
+                }
+
+                function updateLens(e) {
+                    if (!imageContainer || !lens) return;
+                    const rect = imageContainer.getBoundingClientRect();
+                    let x = e.clientX - rect.left;
+                    let y = e.clientY - rect.top;
+                    const lensSize = lens.offsetWidth || 140;
+                    const halfLens = lensSize / 2;
+                    x = Math.min(Math.max(x, halfLens), rect.width - halfLens);
+                    y = Math.min(Math.max(y, halfLens), rect.height - halfLens);
+                    lens.style.left = (x - halfLens) + 'px';
+                    lens.style.top = (y - halfLens) + 'px';
+                    const percentX = (x / rect.width) * 100;
+                    const percentY = (y / rect.height) * 100;
+                    lens.style.backgroundPosition = percentX + '% ' + percentY + '%';
+                }
+
+                imageContainer.addEventListener('mouseenter', function(e) {
+                    lens.classList.add('active');
+                    updateLens(e);
+                });
+                imageContainer.addEventListener('mousemove', function(e) {
+                    updateLens(e);
+                });
+                imageContainer.addEventListener('mouseleave', function() {
+                    lens.classList.remove('active');
+                });
+                card.addEventListener('mouseleave', function() {
+                    lens.classList.remove('active');
+                });
+            });
+
+            console.log('🚀 TANA\' ARTI — Landing Page Final Siap!');
+            console.log('🔥 High-Tech meets High-Tradition — untuk juri tercinta.');
+
+        })();
+    </script>
+
 </body>
 </html>
