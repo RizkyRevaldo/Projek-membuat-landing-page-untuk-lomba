@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TANA' ARTI — Tenun Ikat Dayak</title>
 
+    <!-- Meta untuk SEO & Open Graph -->
+    <meta name="description" content="TANA' ARTI – Tenun Ikat Dayak, warisan leluhur yang diberdayakan untuk masa depan. Mendukung SDGs 5, 8, 11, 12." />
+    <meta property="og:title" content="TANA' ARTI — Tenun Ikat Dayak" />
+    <meta property="og:description" content="Dijahit oleh Doa, Dikenakan oleh Ksatria." />
+    <meta property="og:image" content="assets/og-image.jpg" /> <!-- ganti dengan gambar OG -->
+    <meta property="og:url" content="https://tanaarti.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
@@ -13,8 +21,23 @@
 </head>
 <body>
 
+    <!-- ===== NAVBAR STICKY ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">✦ TANA' ARTI</div>
+            <div class="nav-links">
+                <a href="#narrative">Narasi</a>
+                <a href="#philosophy">Filosofi</a>
+                <a href="#showroom">Koleksi</a>
+                <a href="#impact">Dampak</a>
+            </div>
+        </div>
+        <div class="reading-progress" id="readingProgress"></div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
     <section id="hero">
-        <video class="hero-video-bg" autoplay muted loop playsinline id="heroVideo">
+        <video class="hero-video-bg" autoplay muted loop playsinline id="heroVideo" poster="assets/hero-poster.jpg">
             <source src="https://www.pexels.com/download/video/11716400/" type="video/mp4" />
             Your browser does not support the video tag.
         </video>
@@ -46,6 +69,7 @@
         </button>
     </section>
 
+    <!-- ===== NARRATIVE ===== -->
     <section id="narrative">
         <div class="narrative-grid">
             <div class="narrative-text" id="narrativeText">
@@ -73,13 +97,14 @@
             </div>
             <div class="narrative-image" id="narrativeImage">
                 <div class="image-wrapper">
-                    <img src="assets/section2.png" alt="Tangan penenun merangkai benang tenun ikat Dayak" />
+                    <img src="assets/section2.png" alt="Tangan penenun merangkai benang tenun ikat Dayak" loading="lazy" />
                     <div class="image-overlay"></div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- ===== PHILOSOPHY ===== -->
     <section id="philosophy">
         <div class="philosophy-header" id="philosophyHeader">
             <span class="section-badge">Bahasa Leluhur</span>
@@ -93,7 +118,7 @@
         <div class="motif-grid" id="motifGrid">
             <button class="motif-card" data-motif="1" aria-haspopup="dialog">
                 <span class="motif-image">
-                    <img src="assets/naga.png" alt="Motif Naga Jaga" style="width: 100%; height: auto; border-radius: 8px 8px 0 0;" />
+                    <img src="assets/naga.png" alt="Motif Naga Jaga" loading="lazy" />
                 </span>
                 <span class="card-content">
                     <span class="motif-icon">🐉</span>
@@ -105,7 +130,7 @@
 
             <button class="motif-card" data-motif="2" aria-haspopup="dialog">
                 <span class="motif-image">
-                    <img src="assets/burung.png" alt="Motif Burung Tingang" style="width: 100%; height: auto; border-radius: 8px 8px 0 0;" />
+                    <img src="assets/burung.png" alt="Motif Burung Tingang" loading="lazy" />
                 </span>
                 <span class="card-content">
                     <span class="motif-icon">🦅</span>
@@ -117,7 +142,7 @@
 
             <button class="motif-card" data-motif="3" aria-haspopup="dialog">
                 <span class="motif-image">
-                    <img src="assets/tali.png" alt="Motif Tali Nyawa" style="width: 100%; height: auto; border-radius: 8px 8px 0 0;" />
+                    <img src="assets/tali.png" alt="Motif Tali Nyawa" loading="lazy" />
                 </span>
                 <span class="card-content">
                     <span class="motif-icon">♾️</span>
@@ -129,6 +154,7 @@
         </div>
     </section>
 
+    <!-- ===== SHOWROOM ===== -->
     <section id="showroom">
         <div class="showroom-header" id="showroomHeader">
             <span class="section-badge">Koleksi Eksklusif</span>
@@ -145,7 +171,7 @@
         <div class="product-grid" id="productGrid">
             <div class="product-card" data-texture="https://images.unsplash.com/photo-1583494936714-1a029150d45d?w=1200&auto=format&fit=crop&q=90">
                 <div class="product-image" id="prod1">
-                    <img src="assets/section4A.png" alt="Blazer Tenun Ikat Dayak Modern" />
+                    <img src="assets/section4A.png" alt="Blazer Tenun Ikat Dayak Modern" loading="lazy" />
                     <div class="texture-lens" id="lens1"></div>
                 </div>
                 <div class="product-info">
@@ -157,7 +183,7 @@
             </div>
             <div class="product-card" data-texture="https://images.unsplash.com/photo-1620799139801-8df7eb53f5b3?w=1200&auto=format&fit=crop&q=90">
                 <div class="product-image" id="prod2">
-                    <img src="assets/section4B.png" alt="Tote Bag Tenun Ikat Dayak" />
+                    <img src="assets/section4B.png" alt="Tote Bag Tenun Ikat Dayak" loading="lazy" />
                     <div class="texture-lens" id="lens2"></div>
                 </div>
                 <div class="product-info">
@@ -169,7 +195,7 @@
             </div>
             <div class="product-card" data-texture="https://images.unsplash.com/photo-1604416365815-db0f18512642?w=1200&auto=format&fit=crop&q=90">
                 <div class="product-image" id="prod3">
-                    <img src="assets/Section4C.png" alt="Wall Tapestry Tenun Ikat Dayak" />
+                    <img src="assets/Section4C.png" alt="Wall Tapestry Tenun Ikat Dayak" loading="lazy" />
                     <div class="texture-lens" id="lens3"></div>
                 </div>
                 <div class="product-info">
@@ -182,6 +208,7 @@
         </div>
     </section>
 
+    <!-- ===== IMPACT ===== -->
     <section id="impact">
         <div class="impact-header" id="impactHeader">
             <span class="section-badge">Dampak Berkelanjutan</span>
@@ -197,17 +224,17 @@
 
         <div class="stats-grid" id="statsGrid">
             <div class="stat-item">
-                <span class="stat-number">150+</span>
+                <span class="stat-number" data-count="150">150+</span>
                 <span class="stat-label">Penenun Perempuan Diberdayakan</span>
                 <span class="stat-sub">SDG 5 · Kesetaraan Gender</span>
             </div>
             <div class="stat-item">
-                <span class="stat-number">12</span>
+                <span class="stat-number" data-count="12">12</span>
                 <span class="stat-label">Motif Punah Dihidupkan Kembali</span>
                 <span class="stat-sub">SDG 11 · Warisan Budaya</span>
             </div>
             <div class="stat-item">
-                <span class="stat-number">5</span>
+                <span class="stat-number" data-count="5">5</span>
                 <span class="stat-label">Desa Tenun Didukung</span>
                 <span class="stat-sub">SDG 8 · Ekonomi Berkelanjutan</span>
             </div>
@@ -228,6 +255,7 @@
         </div>
     </section>
 
+    <!-- ===== FINAL CTA ===== -->
     <section id="final-cta">
         <div class="final-cta-content" id="finalCtaContent">
             <span class="section-badge">Bergabunglah</span>
@@ -265,6 +293,7 @@
         </footer>
     </section>
 
+    <!-- ===== OVERLAY FILOSOFI MOTIF (DITAMBAHKAN) ===== -->
     <div class="motif-overlay" id="motifOverlay" role="dialog" aria-modal="true" aria-hidden="true">
         <div class="overlay-card" id="overlayCard">
             <button class="close-btn" id="closeOverlay" aria-label="Tutup Detail">✕</button>
@@ -276,6 +305,27 @@
         </div>
     </div>
 
+    <!-- ===== MODAL CTA ===== -->
+    <div class="modal-overlay" id="ctaModal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-card">
+            <button class="modal-close" id="modalClose" aria-label="Tutup">✕</button>
+            <span class="modal-icon">🧵</span>
+            <h3 class="modal-title">Tenunkan Kisahmu</h3>
+            <p class="modal-desc">
+                Dapatkan akses eksklusif ke <strong>E-Book Motif & Filosofi</strong> serta simulasi dampak sosialmu.
+            </p>
+            <form class="modal-form" id="modalForm">
+                <input type="email" placeholder="Alamat email kamu" required />
+                <button type="submit" class="btn-primary">Dapatkan Sekarang</button>
+            </form>
+            <p class="modal-footnote">Kami tidak akan spam. Setiap langkahmu mendukung penenun perempuan.</p>
+        </div>
+    </div>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+    <!-- ===== AUDIO ===== -->
     <audio id="ambientAudio" loop preload="none">
         <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg" />
     </audio>
