@@ -7,7 +7,7 @@
         // Init semua sub-sistem interaksi
         initSoundSystem();
         initScrollAndNavigation();
-        initPhilosophyOverlay();   // <-- Pastikan ini berjalan
+        initPhilosophyOverlay();   
         initTextureZoomLens();
         initIntersectionObserver();
         initStickyNavbar();
