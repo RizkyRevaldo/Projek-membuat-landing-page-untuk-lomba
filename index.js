@@ -1,8 +1,3 @@
-/**
- * TANA' ARTI — Core Interaction Logic
- * Engineer: Rizky Revaldo
- * Year: 2026
- */
 
 (function () {
     'use strict';
@@ -27,7 +22,6 @@
 
         if (!audio || !toggleBtn) return;
 
-        // Edukasi Hustler: Mengubah source audio eksternal ke trek atmospheric yang lebih cocok secara budaya jika gagal load
         toggleBtn.addEventListener('click', (e) => {
             e.stopPropagation();
             
@@ -37,7 +31,6 @@
                 toggleBtn.style.background = 'rgba(255, 255, 255, 0.03)';
                 isPlaying = false;
             } else {
-                // Siasat UX: Mencegah error play() Autoplay Policy browser modern
                 audio.play()
                     .then(() => {
                         soundIcon.textContent = '🔊';
@@ -46,7 +39,6 @@
                     })
                     .catch((error) => {
                         console.warn("Audio play blocked or failed: ", error);
-                        // Fallback interaksi visual jika audio diblokir sistem browser
                         soundIcon.textContent = '⚠️';
                         setTimeout(() => { soundIcon.textContent = '🔇'; }, 1000);
                     });
@@ -75,7 +67,7 @@
             });
         }
 
-        // Efek Micro-Feedback Premium saat tombol ditekan juri
+        // Efek Micro-Feedback Premium dengan Pencegahan Double Submission Beruntun
         const ctaFeedback = function(buttonElement, loadingText, originalText, alertMessage) {
             buttonElement.addEventListener('click', function(e) {
                 e.preventDefault();
@@ -89,8 +81,6 @@
                     this.textContent = originalText;
                     this.style.opacity = '1';
                     this.classList.remove('processing');
-                    
-                    // Custom Modal/Alert bertema luxury
                     alert(alertMessage);
                 }, 1000);
             });
@@ -153,16 +143,17 @@
             detailSymbolism.textContent = data.symbolism;
 
             overlay.classList.add('active');
-            document.body.style.overflow = 'hidden'; // Kunci scroll background demi kenyamanan UX
+            overlay.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
         }
 
         function closeOverlayFn() {
             overlay.classList.remove('active');
+            overlay.setAttribute('aria-hidden', 'true');
             document.body.style.overflow = '';
             document.querySelectorAll('.motif-card').forEach(c => c.classList.remove('active'));
         }
 
-        // Delegasi Event untuk kartu motif
         document.querySelectorAll('.motif-card').forEach(card => {
             card.addEventListener('click', function (e) {
                 e.stopPropagation();
@@ -175,8 +166,6 @@
 
         closeBtn.addEventListener('click', closeOverlayFn);
         overlay.addEventListener('click', (e) => { if (e.target === overlay) closeOverlayFn(); });
-        
-        // Fitur Aksesibilitas: Menutup dengan tombol ESC keyboard
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeOverlayFn(); });
     }
 
@@ -193,13 +182,13 @@
 
             if (!imageContainer || !lens || !textureUrl) return;
 
-            // Suntik background gambar resolusi tinggi langsung dari data attribute HTML
             lens.style.backgroundImage = `url('${textureUrl}')`;
 
             function handleZoom(e) {
+                // Siasat Kritis Mobile: Mencegah halaman bergulir saat berinteraksi dengan lensa tekstur produk
+                if (e.cancelable) e.preventDefault();
+
                 const rect = imageContainer.getBoundingClientRect();
-                
-                // Ambil koordinat fleksibel (Aman untuk kursor mouse maupun gestur layar sentuh smartphone)
                 let clientX = e.clientX;
                 let clientY = e.clientY;
 
@@ -214,20 +203,17 @@
                 const lensSize = lens.offsetWidth || 140;
                 const halfLens = lensSize / 2;
 
-                // Batasi posisi lensa agar tidak keluar dari area frame box foto produk
                 x = Math.min(Math.max(x, halfLens), rect.width - halfLens);
                 y = Math.min(Math.max(y, halfLens), rect.height - halfLens);
 
                 lens.style.left = (x - halfLens) + 'px';
                 lens.style.top = (y - halfLens) + 'px';
 
-                // Kalkulasi presisi persentase pergeseran tekstur kain premium kain tenun
                 const percentX = (x / rect.width) * 100;
                 const percentY = (y / rect.height) * 100;
                 lens.style.backgroundPosition = `${percentX}% ${percentY}%`;
             }
 
-            // Kumpulan event untuk Mouse (Desktop juri)
             imageContainer.addEventListener('mouseenter', (e) => {
                 lens.classList.add('active');
                 handleZoom(e);
@@ -235,12 +221,12 @@
             imageContainer.addEventListener('mousemove', handleZoom);
             imageContainer.addEventListener('mouseleave', () => lens.classList.remove('active'));
 
-            // FIX CRITICAL BUG JURI: Kumpulan event untuk Touch Screen (Mobile Phone/Tablet juri)
+            // Memperbaiki Bugs Mobile: Flag passive diset ke false agar preventDefault dapat dieksekusi secara legal oleh browser
             imageContainer.addEventListener('touchstart', (e) => {
                 lens.classList.add('active');
                 handleZoom(e);
-            }, { passive: true });
-            imageContainer.addEventListener('touchmove', handleZoom, { passive: true });
+            }, { passive: false });
+            imageContainer.addEventListener('touchmove', handleZoom, { passive: false });
             imageContainer.addEventListener('touchend', () => lens.classList.remove('active'));
         });
     }
@@ -253,7 +239,6 @@
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('is-visible');
-                    // Stop mengamati elemen jika sudah muncul demi menghemat RAM perangkat juri
                     observer.unobserve(entry.target); 
                 }
             });
