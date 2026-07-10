@@ -103,21 +103,21 @@
 
         const motifData = {
             1: {
-                icon: '🐉',
+                icon: '',
                 name: 'Naga Jaga',
                 color: 'Emas Tua · Pelindung macro',
                 philosophy: 'Naga dalam kosmologi spiritual Dayak merupakan manifestasi penguasa alam air dan bawah tanah yang bijaksana. Motif ini bertindak sebagai perisai spiritual makro bagi seluruh gerbang kampung halaman, melindungi entitas komunal dari ancaman energi negatif luar serta marabahaya.',
                 symbolism: 'Simbolisme: Benteng pertahanan gaib, stabilitas komunal, dan kepemimpinan adat yang sakral.'
             },
             2: {
-                icon: '🦅',
+                icon: '',
                 name: 'Burung Tingang',
                 color: 'Merah Tanah · Panglima Langit',
                 philosophy: 'Burung Enggang (Tingang) adalah simbol kedaulatan absolut dan perantara dunia atas dengan manusia. Ditenun khusus sebagai perlindungan bagi para jiwa pejuang agung agar memiliki kedaulatan berpikir, kebebasan, dan derajat kehormatan yang tinggi di medan juang kehidupan.',
                 symbolism: 'Simbolisme: Kemerdekaan jiwa, perlindungan penguasa langit, dan keberanian tanpa batas.'
             },
             3: {
-                icon: '♾️',
+                icon: '',
                 name: 'Tali Nyawa',
                 color: 'Hitam-Putih · Siklus Abadi',
                 philosophy: 'Manifestasi dari jalinan akar prasejarah Kalimantan yang tak terputus. Menggambarkan dualitas kosmos (baik-buruk, hidup-mati) dalam harmoni yang sempurna. Ditenun untuk memperkuat ikatan kekeluargaan dan jaring pemikat rezeki bagi keturunan selanjutnya.',
