@@ -1309,6 +1309,7 @@ body {
     .footer-copy .divider {
         display: none;
     }
+    
 }
 
 /* ============================================================ */
@@ -1556,12 +1557,6 @@ body {
 }
 
 @media (max-width: 480px) {
-    .nav-links a:not(:first-child) {
-        display: none; 
-    }
-    .nav-links a:first-child {
-        display: block;
-    }
     .nav-logo {
         font-size: 0.9rem;
     }
