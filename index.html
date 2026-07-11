@@ -22,22 +22,28 @@
 <body>
 
     <!-- ===== NAVBAR STICKY ===== -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">✦ TANA' ARTI</div>
-            <div class="nav-links">
-                <a href="#narrative">Narasi</a>
-                <a href="#philosophy">Filosofi</a>
-                <a href="#showroom">Koleksi</a>
-                <a href="#impact">Dampak</a>
-            </div>
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">✦ TANA' ARTI</div>
+        <!-- Tombol Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+            <a href="#narrative">Narasi</a>
+            <a href="#philosophy">Filosofi</a>
+            <a href="#showroom">Koleksi</a>
+            <a href="#impact">Dampak</a>
         </div>
-        <div class="reading-progress" id="readingProgress"></div>
-    </nav>
+    </div>
+    <div class="reading-progress" id="readingProgress"></div>
+</nav>
 
     <!-- ===== HERO ===== -->
     <section id="hero">
-        <video class="hero-video-bg" autoplay muted loop playsinline id="heroVideo" poster="assets/hero-poster.jpg">
+         <video class="hero-video-bg" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" id="heroVideo">
             <source src="https://www.pexels.com/download/video/11716400/" type="video/mp4" />
             Your browser does not support the video tag.
         </video>
@@ -97,7 +103,7 @@
             </div>
             <div class="narrative-image" id="narrativeImage">
                 <div class="image-wrapper">
-                    <img src="assets/section2.png" alt="Tangan penenun merangkai benang tenun ikat Dayak" loading="lazy" />
+                    <img src="assets/section2.png" alt="Tangan penenun merangkai benang tenun ikat Dayak" loading="lazy"  decoding="async" />
                     <div class="image-overlay"></div>
                 </div>
             </div>
@@ -118,7 +124,7 @@
         <div class="motif-grid" id="motifGrid">
             <button class="motif-card" data-motif="1" aria-haspopup="dialog">
                 <span class="motif-image">
-                    <img src="assets/naga.png" alt="Motif Naga Jaga" loading="lazy" />
+                    <img src="assets/naga.png" alt="Motif Naga Jaga" loading="lazy" decoding="async"  />
                 </span>
                 <span class="card-content">
                     <span class="motif-icon"></span>
@@ -130,7 +136,7 @@
 
             <button class="motif-card" data-motif="2" aria-haspopup="dialog">
                 <span class="motif-image">
-                    <img src="assets/burung.png" alt="Motif Burung Tingang" loading="lazy" />
+                    <img src="assets/burung.png" alt="Motif Burung Tingang" loading="lazy" decoding="async" />
                 </span>
                 <span class="card-content">
                     <span class="motif-icon"></span>
@@ -142,7 +148,7 @@
 
             <button class="motif-card" data-motif="3" aria-haspopup="dialog">
                 <span class="motif-image">
-                    <img src="assets/tali.png" alt="Motif Tali Nyawa" loading="lazy" />
+                    <img src="assets/tali.png" alt="Motif Tali Nyawa" loading="lazy" decoding="async" />
                 </span>
                 <span class="card-content">
                     <span class="motif-icon"></span>
@@ -171,7 +177,7 @@
         <div class="product-grid" id="productGrid">
             <div class="product-card" data-texture="https://images.unsplash.com/photo-1583494936714-1a029150d45d?w=1200&auto=format&fit=crop&q=90">
                 <div class="product-image" id="prod1">
-                    <img src="assets/section4A.png" alt="Blazer Tenun Ikat Dayak Modern" loading="lazy" />
+                    <img src="assets/section4A.png" alt="Blazer Tenun Ikat Dayak Modern" loading="lazy" decoding="async"  />
                     <div class="texture-lens" id="lens1"></div>
                 </div>
                 <div class="product-info">
@@ -183,7 +189,7 @@
             </div>
             <div class="product-card" data-texture="https://images.unsplash.com/photo-1620799139801-8df7eb53f5b3?w=1200&auto=format&fit=crop&q=90">
                 <div class="product-image" id="prod2">
-                    <img src="assets/section4B.png" alt="Tote Bag Tenun Ikat Dayak" loading="lazy" />
+                    <img src="assets/section4B.png" alt="Tote Bag Tenun Ikat Dayak" loading="lazy" decoding="async"  />
                     <div class="texture-lens" id="lens2"></div>
                 </div>
                 <div class="product-info">
@@ -195,7 +201,7 @@
             </div>
             <div class="product-card" data-texture="https://images.unsplash.com/photo-1604416365815-db0f18512642?w=1200&auto=format&fit=crop&q=90">
                 <div class="product-image" id="prod3">
-                    <img src="assets/Section4C.png" alt="Wall Tapestry Tenun Ikat Dayak" loading="lazy" />
+                    <img src="assets/Section4C.png" alt="Wall Tapestry Tenun Ikat Dayak" loading="lazy" decoding="async"  />
                     <div class="texture-lens" id="lens3"></div>
                 </div>
                 <div class="product-info">
@@ -272,9 +278,10 @@
 
         <footer class="footer">
             <div class="footer-links">
-                <a href="#narrative">Narasi</a>
-                <a href="#showroom">Koleksi</a>
-                <a href="#philosophy">Filosofi</a>
+                <a href="#tentang">Tentang Kami</a>
+                <a href="#koleksi">Koleksi</a>
+                <a href="#dampak">Dampak</a>
+                <a href="#kontak">Kontak</a>
             </div>
             <div class="footer-copy">
                 <span>© 2026 ISC: Kecipak Kecipuk Pantai Anyer</span>
@@ -290,7 +297,7 @@
     <div class="motif-overlay" id="motifOverlay" role="dialog" aria-modal="true" aria-hidden="true">
         <div class="overlay-card" id="overlayCard">
             <button class="close-btn" id="closeOverlay" aria-label="Tutup Detail">✕</button>
-            <span class="detail-icon" id="detailIcon">🐉</span>
+            <span class="detail-icon" id="detailIcon"></span>
             <h3 class="detail-name" id="detailName">Naga Jaga</h3>
             <span class="detail-color" id="detailColor">Emas Tua · Pelindung</span>
             <p class="detail-philosophy" id="detailPhilosophy">Filosofi akan dimuat di sini.</p>

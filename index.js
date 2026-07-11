@@ -439,5 +439,43 @@
             });
         });
     }
+    // =============================================================
+// 11. HAMBURGER MENU TOGGLE
+// =============================================================
+function initHamburger() {
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    if (!hamburger || !navLinks) return;
+
+    // Toggle menu saat hamburger diklik
+    hamburger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        hamburger.classList.toggle('active');
+        navLinks.classList.toggle('open');
+    });
+
+    // Tutup menu saat link diklik
+    navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('open');
+        });
+    });
+
+    // Tutup menu saat klik di luar
+    document.addEventListener('click', (e) => {
+        if (!navLinks.contains(e.target) && !hamburger.contains(e.target)) {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('open');
+        }
+    });
+}
+
+// Panggil di dalam DOMContentLoaded
+document.addEventListener('DOMContentLoaded', () => {
+    // ... semua inisialisasi lain ...
+    initHamburger();
+});
 
 })();
+
